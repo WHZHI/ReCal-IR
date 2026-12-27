@@ -19,7 +19,15 @@
 
 ReCal-IR targets single-frame semi-supervised infrared small target detection. In the second stage of Semi-GDINO, the model adapts the target score using learned textual context and calibrates the width and height of pseudo boxes after matching.
 
-![ReCal-IR teacher–student network and the roles of the two modules](https://whzhi.github.io/ReCal-IR/overview.png)
+## Motivation
+
+![Motivation: comparison of SeViL, Semi-GDINO, and ReCal-IR](https://whzhi.github.io/ReCal-IR/detections.png)
+
+The comparison contrasts prompt construction, detection and filtering, and pseudo-box supervision across SeViL, Semi-GDINO, and ReCal-IR.
+
+## Framework
+
+![ReCal-IR framework: Differential Context Prompting and Assignment-Preserving Extent Calibration](https://whzhi.github.io/ReCal-IR/overview.png)
 
 | Module | Where it acts | How it is trained |
 | --- | --- | --- |
@@ -29,8 +37,6 @@ ReCal-IR targets single-frame semi-supervised infrared small target detection. I
 ## Project page
 
 Visit the [ReCal-IR project page](https://whzhi.github.io/ReCal-IR/) for interactive LayerCAM response comparisons, module explanations, and detection results.
-
-![Detection examples on the three datasets](https://whzhi.github.io/ReCal-IR/detections.png)
 
 ## Release status
 
