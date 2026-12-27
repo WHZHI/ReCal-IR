@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>ReCal-IR: Rescoring and Calibration for Infrared Small Target Detection</h1>
+<h1>Rescore Candidates, Calibrate Extents: Rethinking Semi-Supervised Infrared Small Target Detection</h1>
 
 <p>
   <strong>Hongzhi Wang</strong>, <strong>Yanghui Song</strong>, <strong>Yongpeng Wen</strong>, <strong>Yaping Zhang</strong>,<br>
